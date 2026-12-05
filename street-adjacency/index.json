@@ -3,6 +3,15 @@
   "baseSteps": 4,
   "maps": [
     {
+      "mapKey": "2-sides",
+      "file": "2-sides.json",
+      "maxSteps": 30,
+      "metresPerCell": 7.5,
+      "claimable": 81,
+      "pairs": 549,
+      "sha256": "3c76af4ac4e3a0e45cfe718546918e2a67491c5ee51507ea9a5665e4869cb8f1"
+    },
+    {
       "mapKey": "all-sizes",
       "file": "all-sizes.json",
       "maxSteps": 30,

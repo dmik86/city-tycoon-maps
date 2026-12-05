@@ -75,6 +75,18 @@
       "file": "maps/stress-st.json.gz",
       "description": "P4 stress test: the starter map repeated over 1000 x 1000 tiles (3,620 buildings). Hidden, for the phone run.",
       "hidden": true
+    },
+    {
+      "id": "2-sides",
+      "name": "2-sides",
+      "levelRequired": 1,
+      "version": 1,
+      "width": 200,
+      "height": 200,
+      "entranceX": 130,
+      "entranceY": 100,
+      "file": "maps/2-sides.json",
+      "description": "2-sides"
     }
   ]
 }
