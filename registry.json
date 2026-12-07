@@ -35,7 +35,8 @@
       "entranceX": 50,
       "entranceY": 50,
       "file": "maps/minimalistic.json",
-      "description": "Small city with all possible companies"
+      "description": "Small city with all possible companies",
+      "hidden": true
     },
     {
       "id": "stress-telaviv",
