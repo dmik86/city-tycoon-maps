@@ -66,10 +66,13 @@ const families = [
     ['frames/small', '.webp', 22],
     // QuickFlip (the daily market puzzle): the game's emblem and one picture per product a question can show, cut from the
     // owner's 3 x 3 sheets by the game repo's scripts/quickflip/sliceSheet.py (512 px and a 128 px small). The count grows
-    // one sheet at a time; a product without a picture keeps its emoji in the game.
+    // one sheet at a time; a product without a picture keeps its emoji in the game. Since FP1 (2026-12-08) the game
+    // draws the 256 px copies (flip/256, flip/products/256; the game pins them to a full commit sha), one per 512 file.
     ['flip', '.webp', 1],
+    ['flip/256', '.webp', 1],
     ['flip/small', '.webp', 1],
     ['flip/products', '.webp', 90],
+    ['flip/products/256', '.webp', 90],
     ['flip/products/small', '.webp', 62],
 ];
 
@@ -92,6 +95,12 @@ assert.deepStrictEqual(
 );
 assert.deepStrictEqual(files('buildings/companies', '.webp'), [],
     'full-size company art belongs in the git-ignored originals/, not in the published folder');
+// QuickFlip draws the 256 px copy of every picture it can show: a 512 file with no copy is a broken picture in the
+// game (game repo: scripts/quickflip/flipCopies.py writes the missing ones).
+assert.deepStrictEqual(files('flip/products/256', '.webp'), files('flip/products', '.webp'),
+    'every QuickFlip product needs its 256 px copy in flip/products/256');
+assert.deepStrictEqual(files('flip/256', '.webp'), files('flip', '.webp'),
+    'the QuickFlip emblem needs its 256 px copy in flip/256');
 // A class with no face is a broken avatar, not a fallback — the card builds the face URL
 // from the class id alone. (Counts above stay at the number actually shipped; this is the
 // invariant that must hold at every count.)
