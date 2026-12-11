@@ -71,9 +71,13 @@ const families = [
     ['flip', '.webp', 1],
     ['flip/256', '.webp', 1],
     ['flip/small', '.webp', 1],
-    ['flip/products', '.webp', 90],
-    ['flip/products/256', '.webp', 90],
+    ['flip/products', '.webp', 96],
+    ['flip/products/256', '.webp', 96],
     ['flip/products/small', '.webp', 62],
+    // The event icons (256 px and a 96 px small): the game draws the 256 copy, its emoji until a file is published.
+    // The price news (PN1, 2026-12-11): the price going up and going down.
+    ['flip/events', '.webp', 2],
+    ['flip/events/small', '.webp', 2],
 ];
 
 let verified = 0;
