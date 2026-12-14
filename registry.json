@@ -88,6 +88,18 @@
       "entranceY": 100,
       "file": "maps/2-sides.json",
       "description": "2-sides"
+    },
+    {
+      "id": "state university",
+      "name": "state university",
+      "levelRequired": 1,
+      "version": 1,
+      "width": 200,
+      "height": 200,
+      "entranceX": 125,
+      "entranceY": 122,
+      "file": "maps/state university.json",
+      "description": "state university"
     }
   ]
 }
