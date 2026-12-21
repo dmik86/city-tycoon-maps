@@ -6,6 +6,7 @@
 
 Writes
     assets/frames/masters/<group>.png    the sheet as supplied (RGBA, haze removed)
+    (not in the repo since 2026-12-21, for jsDelivr's 50 MB package limit: take it from git history)
     assets/frames/<id>.webp              512x512, alpha (the profile headers)
     assets/frames/small/<id>.webp        160x160, alpha (the picker's 32 CSS px thumbs)
 

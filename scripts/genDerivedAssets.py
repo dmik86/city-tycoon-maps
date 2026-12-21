@@ -29,6 +29,7 @@ older than its source, so re-running this is cheap.
 
 2. Tutorial guide portraits
    assets/tutorial/guide-<pose>.png  (RGBA PNG, 107-152 KB)
+    (not in the repo since 2026-12-21, for jsDelivr's 50 MB package limit: take it from git history)
      -> assets/tutorial/guide-<pose>.webp
 
    These are NOT resized: they are already small (~270x420) and the CSS renders

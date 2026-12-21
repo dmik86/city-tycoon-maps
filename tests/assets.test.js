@@ -38,7 +38,6 @@ const families = [
     ['buildings/walls', '.webp', 16],
     // buildings/walls_lit (96 night facade variants, 10.4 MB) was removed 2026-10-15: nothing in the game uses it
     // since the 3D map engine (P1b), and the room is needed for big maps.
-    ['tutorial', '.png', 9],
     ['tutorial', '.webp', 9],
     ['creatures', '.webp', 30],
     // The adult company-card header's R&D risk ladder, one icon per tier (0/25/50/75/100).
@@ -55,13 +54,11 @@ const families = [
     // The Street's action art: one picture per action (tiles, confirm sheet, Record chips).
     // Masters as generated; the two WebP sizes are derived by scripts/genDerivedAssets.py.
     // The count grows one approved image at a time.
-    ['street/actions/masters', '.png', 11],
     ['street/actions', '.webp', 11],
     ['street/actions/small', '.webp', 11],
     // Avatar frames: one ChatGPT sheet per image group (achievement / paid) is the master;
     // scripts/sliceFrames.py cuts it into frames normalized on the ring's hole. Free frames
     // have no image: the game draws them as a color ring.
-    ['frames/masters', '.png', 2],
     ['frames', '.webp', 22],
     ['frames/small', '.webp', 22],
     // QuickFlip (the daily market puzzle): the game's emblem and one picture per product a question can show, cut from the
@@ -73,7 +70,6 @@ const families = [
     ['flip/small', '.webp', 1],
     ['flip/products', '.webp', 206],
     ['flip/products/256', '.webp', 206],
-    ['flip/products/small', '.webp', 62],
     // The event icons (256 px and a 96 px small): the game draws the 256 copy, its emoji until a file is published.
     // The price news (PN1, 2026-12-11): the price going up and going down.
     ['flip/events', '.webp', 2],
@@ -114,11 +110,6 @@ assert.deepStrictEqual(
     'every street class portrait needs a matching face crop',
 );
 
-assert.deepStrictEqual(
-    files('tutorial', '.webp'),
-    files('tutorial', '.png').map(file => file.replace(/\.png$/, '.webp')),
-    'every tutorial guide PNG needs a matching WebP — run scripts/genDerivedAssets.py',
-);
 
 // A thumb exists to be small. If one ever comes out heavier than a modest budget the
 // generator has regressed (wrong width, wrong quality, or a source that is not 2:1).
@@ -134,7 +125,6 @@ for (const file of [
     'branding/favicon-32x32.png',
     'branding/favicon.ico',
     'branding/mint-street-logo.png',
-    'branding/mint-street-wordmark.png',
     'branding/mint-street-wordmark-line.png',
 ]) { assertImage(file); verified++; }
 

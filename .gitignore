@@ -8,3 +8,5 @@ assets/emblems/masters/
 # the 256px and 64px webp. Kept on disk as genDerivedAssets.py's source.
 assets/street/actions/masters/
 .DS_Store
+# Frame sheet masters (the sliceFrames.py input): not published since 2026-12-21 (jsDelivr's 50 MB package limit)
+assets/frames/masters/
