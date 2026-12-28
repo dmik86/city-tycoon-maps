@@ -25,9 +25,9 @@
       "file": "intro.json",
       "maxSteps": 30,
       "metresPerCell": 7.5,
-      "claimable": 858,
-      "pairs": 16909,
-      "sha256": "c9d2102e01ee3fa0f6026ad6ce8bb924b3fa0a38e79ce9e226de849a610765ac"
+      "claimable": 1008,
+      "pairs": 18210,
+      "sha256": "6b19fef7dc6ae218c5fb22e7a04c003bc14679227d0a6d5d9fb1b0541b761863"
     },
     {
       "mapKey": "minimalistic",
@@ -43,9 +43,9 @@
       "file": "starter map.json",
       "maxSteps": 30,
       "metresPerCell": 7.5,
-      "claimable": 858,
-      "pairs": 16909,
-      "sha256": "cc2502d97e5d31131a0e7fea1d5352782a43d273801d0dfbc74ba1d382167dd4"
+      "claimable": 1008,
+      "pairs": 18210,
+      "sha256": "bfdee6ff5995c842ff4baad73b6b31dc887b12d6aa02921d62295687a3d46cb5"
     },
     {
       "mapKey": "state university",
