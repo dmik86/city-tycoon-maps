@@ -79,9 +79,9 @@
       "file": "Tel Aviv.json",
       "maxSteps": 30,
       "metresPerCell": 7.5,
-      "claimable": 398,
-      "pairs": 3595,
-      "sha256": "b8eddcc2a5495efd4079f0062a59a7db761f5e730ac5cbf49afb086862cb8bc6"
+      "claimable": 408,
+      "pairs": 3693,
+      "sha256": "eec9d9595e44785dccde0a618cecb8c35958abd218261073f9423137f6c4b9d6"
     }
   ]
 }
